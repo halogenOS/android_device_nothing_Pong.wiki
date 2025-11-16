@@ -3,7 +3,7 @@ DISCLAIMER: The halogenOS software is provided "as is", without warranty of any 
 Now to the installation instructions.
 
 **Requirements**
-- 3.2 Firmware (currently tested NOS V3.2-250708-2227)
+- 3.2 Firmware (currently tested NOS V3.2-250917-1451)
 
 **Instructions**
 1. Download the boot.img, vendor_boot.img and recovery.img provided in the release
